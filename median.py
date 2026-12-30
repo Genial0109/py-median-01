@@ -4,6 +4,8 @@ def median(values):
     if not ordered:
         raise ValueError("median of an empty list")
     mid = len(ordered) // 2
+    if len(ordered) % 2 == 0:
+        return (ordered[mid - 1] + ordered[mid]) / 2
     return ordered[mid]
 
 
