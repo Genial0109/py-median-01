@@ -15,3 +15,7 @@ def test_mean():
 def test_median_empty():
     with pytest.raises(ValueError):
         median([])
+
+
+def test_median_even():
+    assert median([1, 2, 3, 4]) == 2.5
